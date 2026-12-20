@@ -1,0 +1,7 @@
+numpy>=1.24,<3
+opencv-python-headless>=4.8,<5
+pyzbar>=0.1.9,<1
+
+# Opcional: habilita la inferencia del modelo cuantizado (models/quantized/*.onnx).
+# El pipeline funciona sin esta dependencia usando sólo heurísticas de OpenCV.
+# onnxruntime>=1.16
